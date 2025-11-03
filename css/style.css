@@ -1,0 +1,40 @@
+body{
+    font-family: sans-serif
+}
+h1{
+    font-size: 50px;
+    color: blue;
+}
+p {
+    font-size: 16px;
+    color: black;
+}
+.word1{
+    text-indent: 48px;
+}
+.word2{
+    color: red;
+}
+a:hover{
+    color: blue;
+}
+h2{
+    border-left: 5px solid red;
+    border-bottom: 5px solid red;
+}
+li{
+    line-height: 28px;
+}
+.word3{
+    text-decoration: line-through;
+}
+img{
+    width: 300px;
+    padding: 10px;
+}
+.word4{
+    border: solid 5px gray;
+}
+.word4:hover{
+    border: solid 5px pink;
+}
